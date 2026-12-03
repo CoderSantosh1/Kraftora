@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { productsSection } from "@/lib/data";
+import { productsSection } from "@/data";
 import SectionHeading from "./SectionHeading";
 
 export default function Products() {

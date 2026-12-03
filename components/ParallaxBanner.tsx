@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { cta } from "@/lib/data";
+import { cta } from "@/data";
 
 export default function ParallaxBanner() {
   return (

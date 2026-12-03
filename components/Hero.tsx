@@ -2,7 +2,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-import { banner } from "@/lib/data";
+import { banner } from "@/data";
 
 const slides = banner.slides;
 const DURATION = banner.slideDuration;

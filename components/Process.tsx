@@ -1,7 +1,7 @@
 import Image from "next/image";
 import SectionHeading from "./SectionHeading";
 
-import { processSection } from "@/lib/data";
+import { processSection } from "@/data";
 
 const { steps } = processSection;
 

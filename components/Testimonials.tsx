@@ -1,7 +1,7 @@
 import Image from "next/image";
 import SectionHeading from "./SectionHeading";
 
-import { testimonial } from "@/lib/data";
+import { testimonial } from "@/data";
 
 const reviews = testimonial.testimonials;
 

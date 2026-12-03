@@ -1,4 +1,4 @@
-// Typed access to data/kraftora.json — components import from here.
+// Typed access to data/kraftora.json — components import from "@/data".
 import raw from "@/data/kraftora.json";
 import type { KraftoraData } from "@/data/kraftora.types";
 

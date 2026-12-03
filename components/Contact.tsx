@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 
-import { contact } from "@/lib/data";
+import { contact } from "@/data";
 
 const { info, enquiryForm: form } = contact;
 

@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { brand, header } from "@/lib/data";
+import { brand, header } from "@/data";
 
 const navLinks = header.navItems;
 

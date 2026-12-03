@@ -3,7 +3,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import SectionHeading from "./SectionHeading";
 
-import { gallery } from "@/lib/data";
+import { gallery } from "@/data";
 
 const items = gallery.images;
 

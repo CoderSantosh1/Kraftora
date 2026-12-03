@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Source_Serif_4, Inter } from "next/font/google";
 import "./globals.css";
-import { brand } from "@/lib/data";
+import { brand } from "@/data";
 
 const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif-family", weight: ["400", "500", "600", "700"] });
 const sans = Inter({ subsets: ["latin"], variable: "--font-sans-family" });

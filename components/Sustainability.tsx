@@ -1,7 +1,7 @@
 import Image from "next/image";
 import SectionHeading from "./SectionHeading";
 
-import { sustainability } from "@/lib/data";
+import { sustainability } from "@/data";
 
 const { stats, pillars, feature } = sustainability;
 

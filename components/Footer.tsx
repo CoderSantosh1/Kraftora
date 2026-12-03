@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { footer, header, productsSection } from "@/lib/data";
+import { footer, header, productsSection } from "@/data";
 import type { SocialIcon } from "@/data/kraftora.types";
 
 const iconPaths: Record<SocialIcon, string> = {

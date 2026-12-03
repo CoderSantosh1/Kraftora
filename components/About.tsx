@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import { about } from "@/lib/data";
+import { about } from "@/data";
 
 const { counters, features, collage } = about;
 
