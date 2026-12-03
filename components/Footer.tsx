@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { footer, header, productsSection } from "@/lib/data";
-import type { SocialIcon } from "@/types/kraftora";
+import type { SocialIcon } from "@/data/kraftora.types";
 
 const iconPaths: Record<SocialIcon, string> = {
   facebook: "M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z",

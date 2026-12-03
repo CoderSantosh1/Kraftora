@@ -1,4 +1,4 @@
-// Types for data/kraftora.json
+// Types for data/kraftora.json (kept next to the JSON in the data folder)
 // Structure: KraftoraPackaging → sections → <Section> → variants → Kraftora<Section>1
 
 /* ---------- shared ---------- */

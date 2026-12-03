@@ -37,13 +37,13 @@ export default function Hero() {
 
         {/* Title only */}
         <div className="relative z-30 mx-auto flex justify-center h-full max-w-7xl items-center px-6 lg:px-10">
-          <h1 key={active} className="text-center [text-shadow:0_2px_6px_rgba(0,0,0,.55),0_6px_30px_rgba(0,0,0,.45)] font-serif text-[40px] leading-[1.08] font-semibold sm:text-[60px] lg:text-[72px]">
+          <h1 key={active} className="text-center font-serif text-[40px] leading-[1.08] font-semibold sm:text-[60px] lg:text-[72px]">
             <span className="block overflow-hidden">
               <span className="block animate-slide-up text-white">{s.titleLine}</span>
             </span>
             <span className="block overflow-hidden">
               <span className="block animate-slide-up" style={{ animationDelay: "180ms" }}>
-                <span className="text-kraft-400">{s.titleHighlight}</span> <span className="text-white">{s.titleSuffix}</span>
+                <span className="text-kraft-800">{s.titleHighlight}</span> <span className="text-white">{s.titleSuffix}</span>
               </span>
             </span>
             <span className="mx-auto mt-6 block h-1 w-24 animate-grow-x rounded-full bg-kraft-400" style={{ animationDelay: "450ms" }} />
