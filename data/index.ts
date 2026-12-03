@@ -1,6 +1,6 @@
 // Typed access to data/kraftora.json — components import from "@/data".
 import raw from "@/data/kraftora.json";
-import type { KraftoraData } from "@/data/kraftora.types";
+import type { KraftoraData } from "@/data/kraftora";
 
 const data = raw as KraftoraData;
 const s = data.KraftoraPackaging.sections;

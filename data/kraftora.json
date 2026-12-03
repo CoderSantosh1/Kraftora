@@ -33,11 +33,11 @@
             "slideDuration": 5000,
             "slides": [
               { "id": "1", "image": "/images/hero-products-hd.webp", "imagePosition": "object-[70%_center]", "titleLine": "Sustainable Packaging &", "titleHighlight": "Paper", "titleSuffix": "Solutions" },
-              { "id": "2", "image": "/images/packaging-wide.webp", "imagePosition": "object-center", "titleLine": "Kraft Boxes", "titleHighlight": "Built to", "titleSuffix": "Protect" },
-              { "id": "3", "image": "/images/product-bags.webp", "imagePosition": "object-center", "titleLine": "Paper Carry Bags", "titleHighlight": "Plastic-Free", "titleSuffix": "Style" },
-              { "id": "4", "image": "/images/product-rolls.webp", "imagePosition": "object-center", "titleLine": "Corrugated & Rolls", "titleHighlight": "Made to", "titleSuffix": "Cushion" },
-              { "id": "5", "image": "/images/product-corrugated.webp", "imagePosition": "object-center", "titleLine": "Recycled Fibre", "titleHighlight": "Zero", "titleSuffix": "Plastic" },
-              { "id": "6", "image": "/images/carry-bag-open.webp", "imagePosition": "object-center", "titleLine": "Custom Branded", "titleHighlight": "Eco", "titleSuffix": "Packaging" }
+              { "id": "2", "image": "/images/hero-packaging-wide-hd.webp", "imagePosition": "object-center", "titleLine": "Kraft Boxes", "titleHighlight": "Built to", "titleSuffix": "Protect" },
+              { "id": "3", "image": "/images/hero-product-bags-hd.webp", "imagePosition": "object-center", "titleLine": "Paper Carry Bags", "titleHighlight": "Plastic-Free", "titleSuffix": "Style" },
+              { "id": "4", "image": "/images/hero-product-rolls-hd.webp", "imagePosition": "object-center", "titleLine": "Corrugated & Rolls", "titleHighlight": "Made to", "titleSuffix": "Cushion" },
+              { "id": "5", "image": "/images/hero-product-corrugated-hd.webp", "imagePosition": "object-center", "titleLine": "Recycled Fibre", "titleHighlight": "Zero", "titleSuffix": "Plastic" },
+              { "id": "6", "image": "/images/hero-carry-bag-open-hd.webp", "imagePosition": "object-center", "titleLine": "Custom Branded", "titleHighlight": "Eco", "titleSuffix": "Packaging" }
             ],
             "marquee": ["Kraft Boxes", "Paper Bags", "Corrugated Rolls", "Paper Tubes", "Mailer Boxes", "Wrapping Paper", "Custom Printing", "Bulk Supply"]
           }
@@ -116,7 +116,7 @@
             "text": "Every box we make is a step away from single-use plastic.",
             "stats": [
               { "id": "1", "value": 100, "suffix": "%", "label": "Recyclable materials" },
-              { "id": "2", "value": 12000, "suffix": " t", "label": "Plastic replaced yearly" },
+              { "id": "2", "value": 1200, "suffix": " t", "label": "Plastic replaced yearly" },
               { "id": "3", "value": 40, "suffix": "%", "label": "Lower carbon footprint" },
               { "id": "4", "value": 500, "suffix": "K", "label": "Trees replanted" }
             ],
@@ -224,7 +224,7 @@
             "productsHref": "#products",
             "contactTitle": "Get in Touch",
             "contact": ["Plot 24, Marlin , USA", "+1 000000", "info@xyz.com", "Mon – Sat, 9 AM – 7 PM"],
-            "copyright": "Kraftora Packaging. All rights reserved.",
+            "copyright": "Kraftora. All rights reserved.",
             "poweredBy": { "prefix": "Powered by", "label": "Lestow.", "href": "https://lestow.com/" },
             "legalLinks": [
               { "id": "1", "label": "Privacy Policy", "href": "#" },

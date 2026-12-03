@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { footer, header, productsSection } from "@/data";
-import type { SocialIcon } from "@/data/kraftora.types";
+import type { SocialIcon } from "@/data/kraftora";
 
 const iconPaths: Record<SocialIcon, string> = {
   facebook: "M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z",
@@ -14,8 +14,8 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         
 
-        <div className="grid gap-12 pb-14 sm:grid-cols-2 lg:grid-cols-4">
-          <div>
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 pb-14 sm:gap-12 lg:grid-cols-4">
+          <div className="col-span-2 sm:col-span-1">
             <a href="#home" className="flex items-center gap-3">
               <Image src={footer.logo} alt="" width={48} height={48} />
               <span className="font-serif text-2xl font-semibold text-kraft-100">{footer.brandName}</span>
@@ -37,7 +37,7 @@ export default function Footer() {
             <h4 className="mb-5 font-serif text-xl text-white">{footer.productsTitle}</h4>
             <ul className="space-y-3">{productsSection.products.map((p) => <li key={p.id}><a href={footer.productsHref} className="transition hover:pl-1 hover:text-kraft-400">{p.title}</a></li>)}</ul>
           </div>
-          <div>
+          <div className="col-span-2 text-center sm:col-span-1 sm:text-left">
             <h4 className="mb-5 font-serif text-xl text-white">{footer.contactTitle}</h4>
             <ul className="space-y-3">
               {footer.contact.map((c) => <li key={c}>{c}</li>)}
@@ -47,7 +47,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-kraft-400/10 py-6">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 text-sm sm:flex-row lg:px-10">
-          <p>© {new Date().getFullYear()} {footer.copyright} {footer.poweredBy.prefix} <a href={footer.poweredBy.href} className="hover:text-kraft-400">{footer.poweredBy.label}</a></p>
+          <p className="text-center sm:text-left">© {new Date().getFullYear()} {footer.copyright} {footer.poweredBy.prefix} <a href={footer.poweredBy.href} className="hover:text-kraft-400">{footer.poweredBy.label}</a></p>
           <div className="flex gap-6">{footer.legalLinks.map((l) => <a key={l.id} href={l.href} className="hover:text-kraft-400">{l.label}</a>)}</div>
         </div>
       </div>

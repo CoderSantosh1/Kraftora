@@ -29,6 +29,7 @@ export default function Hero() {
               fill
               priority={i === 0}
               sizes="100vw"
+              quality={90}
               className={`object-cover ${sl.imagePosition} ${i === active ? "animate-kenburns" : ""}`}
             />
           </div>
@@ -43,7 +44,7 @@ export default function Hero() {
             </span>
             <span className="block overflow-hidden">
               <span className="block animate-slide-up" style={{ animationDelay: "180ms" }}>
-                <span className="text-kraft-800">{s.titleHighlight}</span> <span className="text-white">{s.titleSuffix}</span>
+                <span className="text-red-600">{s.titleHighlight}</span> <span className="text-white">{s.titleSuffix}</span>
               </span>
             </span>
             <span className="mx-auto mt-6 block h-1 w-24 animate-grow-x rounded-full bg-kraft-400" style={{ animationDelay: "450ms" }} />
