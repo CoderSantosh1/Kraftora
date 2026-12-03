@@ -1,0 +1,238 @@
+{
+  "KraftoraPackaging": {
+    "templateComponents": ["template-1"],
+    "sections": {
+      "Brand": {
+        "variants": {
+          "KraftoraBrand1": {
+            "name": "Kraftora",
+            "siteTitle": "Kraftora | Sustainable Packaging & Paper Solutions",
+            "description": "Eco-friendly kraft boxes, paper bags, corrugated sheets, tubes and rolls — sustainable packaging made for modern brands.",
+            "logo": { "src": "/images/logo.svg", "alt": "Kraftora home" },
+            "favicon": "/images/logo.svg"
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "KraftoraHeader1": {
+            "navItems": [
+              { "id": "home", "label": "Home", "href": "#home" },
+              { "id": "about", "label": "About Us", "href": "#about" },
+              { "id": "products", "label": "Products", "href": "#products" },
+              { "id": "sustainability", "label": "Sustainability", "href": "#sustainability" },
+              { "id": "gallery", "label": "Gallery", "href": "#gallery" },
+              { "id": "contact", "label": "Contact Us", "href": "#contact" }
+            ]
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "KraftoraBanner1": {
+            "slideDuration": 5000,
+            "slides": [
+              { "id": "1", "image": "/images/hero-products-hd.webp", "imagePosition": "object-[70%_center]", "titleLine": "Sustainable Packaging &", "titleHighlight": "Paper", "titleSuffix": "Solutions" },
+              { "id": "2", "image": "/images/packaging-wide.webp", "imagePosition": "object-center", "titleLine": "Kraft Boxes", "titleHighlight": "Built to", "titleSuffix": "Protect" },
+              { "id": "3", "image": "/images/product-bags.webp", "imagePosition": "object-center", "titleLine": "Paper Carry Bags", "titleHighlight": "Plastic-Free", "titleSuffix": "Style" },
+              { "id": "4", "image": "/images/product-rolls.webp", "imagePosition": "object-center", "titleLine": "Corrugated & Rolls", "titleHighlight": "Made to", "titleSuffix": "Cushion" },
+              { "id": "5", "image": "/images/product-corrugated.webp", "imagePosition": "object-center", "titleLine": "Recycled Fibre", "titleHighlight": "Zero", "titleSuffix": "Plastic" },
+              { "id": "6", "image": "/images/carry-bag-open.webp", "imagePosition": "object-center", "titleLine": "Custom Branded", "titleHighlight": "Eco", "titleSuffix": "Packaging" }
+            ],
+            "marquee": ["Kraft Boxes", "Paper Bags", "Corrugated Rolls", "Paper Tubes", "Mailer Boxes", "Wrapping Paper", "Custom Printing", "Bulk Supply"]
+          }
+        }
+      },
+      "AboutSection": {
+        "variants": {
+          "KraftoraAboutSection1": {
+            "eyebrow": "About Us",
+            "titlePrefix": "Paper-first packaging,",
+            "titleHighlight": "built to last.",
+            "collage": {
+              "mainImage": { "src": "/images/product-boxes.webp", "alt": "Stacked kraft boxes" },
+              "topImage": { "src": "/images/bag-front.webp", "alt": "Kraft carry bag" },
+              "bottomImage": { "src": "/images/paper-roll.webp", "alt": "Recycled paper roll" },
+              "badgeText": "ECO • PAPER • PACKAGING •",
+              "badgeLogo": "/images/logo.svg",
+              "statCard": { "value": 98, "suffix": "%", "label": "Recycled fibre" }
+            },
+            "features": [
+              { "id": "1", "title": "Custom Print", "image": "/images/open-box.webp" },
+              { "id": "2", "title": "Bulk Supply", "image": "/images/corrugated-stack.webp" },
+              { "id": "3", "title": "Eco Materials", "image": "/images/rope-handle.webp" }
+            ],
+            "counters": [
+              { "id": "1", "value": 15, "suffix": "+", "label": "Years" },
+              { "id": "2", "value": 2500, "suffix": "+", "label": "Clients" },
+              { "id": "3", "value": 120, "suffix": "+", "label": "Products" }
+            ]
+          }
+        }
+      },
+      "Products": {
+        "variants": {
+          "KraftoraProducts1": {
+            "eyebrow": "Our Products",
+            "titlePrefix": "Packaging for",
+            "titleHighlight": "every need",
+            "text": "From shipping cartons to premium carry bags, every product is made from renewable, recyclable paper.",
+            "cta": { "label": "Request pricing", "href": "#contact" },
+            "products": [
+              { "id": "1", "title": "Kraft Shipping Boxes", "text": "Sturdy single & double-wall boxes in custom sizes, ready for your brand print.", "image": "/images/product-boxes.webp", "hoverImage": "/images/open-box.webp", "tag": "Best Seller" },
+              { "id": "2", "title": "Paper Carry Bags", "text": "Rope & twisted handle kraft bags for retail, gifting and premium takeaway.", "image": "/images/product-bags.webp", "hoverImage": "/images/bag-front.webp", "tag": "Retail" },
+              { "id": "3", "title": "Corrugated Sheets", "text": "Flexible corrugated rolls & sheets to cushion and protect fragile goods.", "image": "/images/product-corrugated.webp", "hoverImage": "/images/corrugated-stack.webp", "tag": "Protective" },
+              { "id": "4", "title": "Paper Tubes", "text": "Rigid spiral-wound tubes for posters, textiles, cores and cylindrical packs.", "image": "/images/product-tubes.webp", "hoverImage": "/images/tube-roll.webp", "tag": "Industrial" },
+              { "id": "5", "title": "Kraft Paper Rolls", "text": "Recycled kraft & wrapping rolls in multiple GSMs for wrapping and void fill.", "image": "/images/product-rolls.webp", "hoverImage": "/images/paper-roll.webp", "tag": "Bulk" },
+              { "id": "6", "title": "Gift & Grocery Bags", "text": "Wide-gusset paper bags built to carry weight — a plastic-free swap.", "image": "/images/product-carry-bag-hd.webp", "hoverImage": "/images/carry-bag-open.webp", "tag": "Eco Swap" },
+              { "id": "7", "title": "Mailer & Flat Boxes", "text": "Low-profile flat boxes and mailers for apparel, books and subscriptions.", "image": "/images/flat-box.webp", "hoverImage": "/images/boxes-alt.webp", "tag": "E-commerce" },
+              { "id": "8", "title": "Tall Product Cartons", "text": "Slim folding cartons for bottles, candles, cosmetics and retail displays.", "image": "/images/tall-box.webp", "hoverImage": "/images/product-boxes.webp", "tag": "Retail" }
+            ]
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "KraftoraProcess1": {
+            "eyebrow": "How We Work",
+            "titlePrefix": "From idea to",
+            "titleHighlight": "doorstep",
+            "text": "A simple four-step process built around your timelines.",
+            "steps": [
+              { "id": "1", "number": "01", "title": "Consult & Design", "text": "We study your product, size, weight and brand to pick the right board and style.", "image": "/images/open-box.webp" },
+              { "id": "2", "number": "02", "title": "Sample & Approve", "text": "Get a physical sample with your print within days — tweak until it's perfect.", "image": "/images/rope-handle.webp" },
+              { "id": "3", "number": "03", "title": "Produce at Scale", "text": "Corrugation, die-cutting, printing and folding in our own green facility.", "image": "/images/corrugated-stack.webp" },
+              { "id": "4", "number": "04", "title": "Deliver Anywhere", "text": "Flat-packed to save space and fuel, delivered on schedule across the country.", "image": "/images/flat-box.webp" }
+            ]
+          }
+        }
+      },
+      "Sustainability": {
+        "variants": {
+          "KraftoraSustainability1": {
+            "eyebrow": "Sustainability",
+            "titlePrefix": "Good for business,",
+            "titleHighlight": "better for earth",
+            "text": "Every box we make is a step away from single-use plastic.",
+            "stats": [
+              { "id": "1", "value": 100, "suffix": "%", "label": "Recyclable materials" },
+              { "id": "2", "value": 12000, "suffix": " t", "label": "Plastic replaced yearly" },
+              { "id": "3", "value": 40, "suffix": "%", "label": "Lower carbon footprint" },
+              { "id": "4", "value": 500, "suffix": "K", "label": "Trees replanted" }
+            ],
+            "pillars": [
+              { "id": "1", "icon": "♻", "title": "Recycled Fibre", "text": "Most of our board uses post-consumer recycled fibre.", "image": "/images/corrugated-detail.webp" },
+              { "id": "2", "icon": "🌱", "title": "Responsible Forestry", "text": "Virgin pulp comes only from certified, replanted forests.", "image": "/images/kraft-texture.webp" },
+              { "id": "3", "icon": "💧", "title": "Water-based Inks", "text": "Low-VOC, soy and water-based inks for all custom print.", "image": "/images/bag-front.webp" },
+              { "id": "4", "icon": "☀", "title": "Cleaner Production", "text": "Solar-assisted plant with zero-waste-to-landfill targets.", "image": "/images/corrugated-stack.webp" }
+            ],
+            "feature": {
+              "image": { "src": "/images/product-corrugated.webp", "alt": "Corrugated kraft paper" },
+              "quote": "Packaging that returns to the earth, not the ocean.",
+              "author": "— Our promise"
+            }
+          }
+        }
+      },
+      "CtaSection": {
+        "variants": {
+          "KraftoraCtaSection1": {
+            "image": "/images/packaging-wide.webp",
+            "eyebrow": "Custom Branding",
+            "titlePrefix": "Your logo. Our paper.",
+            "titleHighlight": "Zero plastic.",
+            "text": "Low minimum orders, eco-ink printing and finishes that make unboxing memorable.",
+            "button": { "label": "Start Your Order →", "href": "#contact" }
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "KraftoraGallery1": {
+            "eyebrow": "Gallery",
+            "titlePrefix": "Crafted in",
+            "titleHighlight": "kraft",
+            "text": "A look at the textures, folds and finishes our customers love.",
+            "images": [
+              { "id": "1", "photo": "/images/hero-products-hd.webp", "alt": "Full kraft packaging range", "width": 1776, "height": 1912, "layout": "sm:col-span-2 sm:row-span-2" },
+              { "id": "2", "photo": "/images/product-bags.webp", "alt": "Kraft rope-handle bags", "width": 500, "height": 500, "layout": "" },
+              { "id": "3", "photo": "/images/product-tubes.webp", "alt": "Paper tube", "width": 240, "height": 460, "layout": "sm:row-span-2" },
+              { "id": "4", "photo": "/images/open-box.webp", "alt": "Open kraft box", "width": 300, "height": 225, "layout": "" },
+              { "id": "5", "photo": "/images/product-rolls.webp", "alt": "Kraft paper rolls and corrugated", "width": 720, "height": 280, "layout": "sm:col-span-2" },
+              { "id": "6", "photo": "/images/rope-handle.webp", "alt": "Rope handle detail", "width": 280, "height": 260, "layout": "" },
+              { "id": "7", "photo": "/images/corrugated-detail.webp", "alt": "Corrugated texture", "width": 180, "height": 420, "layout": "sm:row-span-2" },
+              { "id": "8", "photo": "/images/paper-roll.webp", "alt": "Recycled paper roll", "width": 330, "height": 200, "layout": "" },
+              { "id": "9", "photo": "/images/flat-box.webp", "alt": "Flat mailer box", "width": 520, "height": 165, "layout": "sm:col-span-2" },
+              { "id": "10", "photo": "/images/carry-bag-open.webp", "alt": "Open kraft carry bag", "width": 390, "height": 250, "layout": "" },
+              { "id": "11", "photo": "/images/bag-front.webp", "alt": "Kraft shopping bag", "width": 320, "height": 330, "layout": "" },
+              { "id": "12", "photo": "/images/corrugated-stack.webp", "alt": "Stacked corrugated board", "width": 520, "height": 180, "layout": "sm:col-span-2" }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "KraftoraTestimonial1": {
+            "eyebrow": "Testimonials",
+            "titlePrefix": "Loved by",
+            "titleHighlight": "growing brands",
+            "testimonials": [
+              { "id": "1", "name": "Ananya R.", "role": "D2C Skincare Brand", "text": "Switching to their kraft mailers cut our damage returns and our customers love the plastic-free unboxing.", "image": "/images/open-box.webp", "rating": 5 },
+              { "id": "2", "name": "Vikram S.", "role": "Fashion Retail Chain", "text": "The rope-handle bags look premium in our stores. Consistent quality across every bulk order.", "image": "/images/bag-front.webp", "rating": 5 },
+              { "id": "3", "name": "Meera K.", "role": "Textile Exporter", "text": "Fast samples, honest pricing and on-time delivery. Their tubes and rolls are now our default.", "image": "/images/tube-roll.webp", "rating": 5 }
+            ]
+          }
+        }
+      },
+      "ContactPage": {
+        "variants": {
+          "KraftoraContactPage1": {
+            "eyebrow": "Contact Us",
+            "titlePrefix": "Let's pack it",
+            "titleHighlight": "greener.",
+            "info": [
+              { "id": "1", "label": "Visit Us", "value": "Plot 24, Marlin , USA" },
+              { "id": "2", "label": "Call Us", "value": "+1 000000" },
+              { "id": "3", "label": "Email", "value": "info@xyz.com" }
+            ],
+            "enquiryForm": {
+              "namePlaceholder": "Full name",
+              "emailPlaceholder": "Email address",
+              "phonePlaceholder": "Phone number",
+              "productPlaceholder": "Product interest",
+              "productOptions": ["Kraft Boxes", "Paper Bags", "Corrugated Sheets", "Paper Tubes", "Paper Rolls"],
+              "messagePlaceholder": "Quantity, sizes, printing needs…",
+              "submitLabel": "Send Enquiry",
+              "successMessage": "Thanks! Our team will get back to you shortly."
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "KraftoraFooter1": {
+            "logo": "/images/logo.svg",
+            "brandName": "Kraftora",
+            "about": "Sustainable packaging & paper solutions for brands that care about what they leave behind.",
+            "socials": [
+              { "id": "1", "name": "Facebook", "href": "https://facebook.com", "icon": "facebook" },
+              { "id": "2", "name": "Instagram", "href": "https://instagram.com", "icon": "instagram" },
+              { "id": "3", "name": "LinkedIn", "href": "https://linkedin.com", "icon": "linkedin" }
+            ],
+            "quickLinksTitle": "Quick Links",
+            "productsTitle": "Products",
+            "productsHref": "#products",
+            "contactTitle": "Get in Touch",
+            "contact": ["Plot 24, Marlin , USA", "+1 000000", "info@xyz.com", "Mon – Sat, 9 AM – 7 PM"],
+            "copyright": "Kraftora Packaging. All rights reserved.",
+            "poweredBy": { "prefix": "Powered by", "label": "Lestow.", "href": "https://lestow.com/" },
+            "legalLinks": [
+              { "id": "1", "label": "Privacy Policy", "href": "#" },
+              { "id": "2", "label": "Terms", "href": "#" }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
