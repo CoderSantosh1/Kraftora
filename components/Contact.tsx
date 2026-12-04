@@ -20,7 +20,11 @@ export default function Contact() {
             {info.map((i) => (
               <li key={i.id} className="border-l-2 border-kraft-400 pl-5">
                 <div className="text-sm uppercase tracking-widest text-kraft-300">{i.label}</div>
-                <div className="mt-1 text-lg text-white">{i.value}</div>
+                {i.href ? (
+                  <a href={i.href} className="mt-1 block text-lg text-white transition-colors hover:text-kraft-400">{i.value}</a>
+                ) : (
+                  <div className="mt-1 text-lg text-white">{i.value}</div>
+                )}
               </li>
             ))}
           </ul>

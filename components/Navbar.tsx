@@ -34,12 +34,15 @@ export default function Navbar() {
   const go = (id: string) => (e: React.MouseEvent) => {
     e.preventDefault();
     setOpen(false);
+    // Unlock page scroll first — smooth scrolling is cancelled while body has overflow:hidden (menu open)
+    document.body.style.overflow = "";
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
     history.replaceState(null, "", `#${id}`);
   };
 
   return (
-    <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${scrolled ? "bg-forest-950/90 py-3 shadow-lg shadow-black/20 backdrop-blur-md" : "bg-forest-900 py-5"}`}>
+    <>
+    <header className={`fixed inset-x-0 top-0 z-[60] transition-all duration-500 ${scrolled ? "bg-forest-950/90 py-3 shadow-lg shadow-black/20 backdrop-blur-md" : "bg-forest-900 py-5"}`}>
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 lg:px-10">
         <a href="#home" onClick={go("home")} className="group flex items-center gap-3 animate-fade-in" aria-label={brand.logo.alt}>
           <Image src={brand.logo.src} alt="" width={52} height={52} priority className="transition-transform duration-500 group-hover:rotate-[-8deg] group-hover:scale-110" />
@@ -57,23 +60,25 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <button onClick={() => setOpen(!open)} className="relative z-50 flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-md lg:hidden" aria-label="Toggle menu" aria-expanded={open}>
+        <button onClick={() => setOpen(!open)} className="relative z-50 flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-md lg:hidden" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} aria-controls="mobile-menu">
           <span className={`h-0.5 w-6 bg-kraft-100 transition-all duration-300 ${open ? "translate-y-2 rotate-45" : ""}`} />
           <span className={`h-0.5 w-6 bg-kraft-100 transition-all duration-300 ${open ? "opacity-0" : ""}`} />
           <span className={`h-0.5 w-6 bg-kraft-100 transition-all duration-300 ${open ? "-translate-y-2 -rotate-45" : ""}`} />
         </button>
       </nav>
-
-      {/* Mobile menu */}
-      <div className={`fixed inset-0 z-40 bg-forest-950/97 backdrop-blur-lg transition-all duration-500 lg:hidden ${open ? "visible opacity-100" : "invisible opacity-0"}`}>
-        <ul className="flex h-full flex-col items-center justify-center gap-7">
-          {navLinks.map((l, i) => (
-            <li key={l.id} className={`transition-all duration-500 ${open ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"}`} style={{ transitionDelay: open ? `${100 + i * 60}ms` : "0ms" }}>
-              <a href={`#${l.id}`} onClick={go(l.id)} className={`font-serif text-3xl ${active === l.id ? "text-kraft-400" : "text-kraft-50"}`}>{l.label}</a>
-            </li>
-          ))}
-        </ul>
-      </div>
     </header>
+
+    {/* Mobile menu — rendered OUTSIDE <header>: the header's backdrop-blur would otherwise
+        trap this fixed overlay inside the header bar instead of covering the screen */}
+    <div id="mobile-menu" className={`fixed inset-0 z-[55] bg-forest-950 transition-all duration-500 lg:hidden ${open ? "visible opacity-100" : "invisible opacity-0"}`} aria-hidden={!open}>
+      <ul className="flex h-full flex-col items-center justify-center gap-7 px-6">
+        {navLinks.map((l, i) => (
+          <li key={l.id} className={`transition-all duration-500 ${open ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"}`} style={{ transitionDelay: open ? `${100 + i * 60}ms` : "0ms" }}>
+            <a href={`#${l.id}`} onClick={go(l.id)} tabIndex={open ? 0 : -1} className={`block px-4 py-1 font-serif text-3xl transition-colors hover:text-kraft-300 ${active === l.id ? "text-kraft-400" : "text-kraft-50"}`}>{l.label}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+    </>
   );
 }

@@ -192,8 +192,8 @@
             "titleHighlight": "greener.",
             "info": [
               { "id": "1", "label": "Visit Us", "value": "Plot 24, Marlin , USA" },
-              { "id": "2", "label": "Call Us", "value": "+1 000000" },
-              { "id": "3", "label": "Email", "value": "info@xyz.com" }
+              { "id": "2", "label": "Call Us", "value": "+1 000000", "href": "tel:+1000000" },
+              { "id": "3", "label": "Email", "value": "info@xyz.com", "href": "mailto:info@xyz.com" }
             ],
             "enquiryForm": {
               "namePlaceholder": "Full name",
@@ -223,7 +223,12 @@
             "productsTitle": "Products",
             "productsHref": "#products",
             "contactTitle": "Get in Touch",
-            "contact": ["Plot 24, Marlin , USA", "+1 000000", "info@xyz.com", "Mon – Sat, 9 AM – 7 PM"],
+            "contact": [
+              { "id": "1", "value": "Plot 24, Marlin , USA" },
+              { "id": "2", "value": "+1 000000", "href": "tel:+1000000" },
+              { "id": "3", "value": "info@xyz.com", "href": "mailto:info@xyz.com" },
+              { "id": "4", "value": "Mon – Sat, 9 AM – 7 PM" }
+            ],
             "copyright": "Kraftora. All rights reserved.",
             "poweredBy": { "prefix": "Powered by", "label": "Lestow.", "href": "https://lestow.com/" },
             "legalLinks": [

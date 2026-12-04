@@ -154,6 +154,8 @@ export interface ContactInfo {
   id: string;
   label: string;
   value: string;
+  /** tel: / mailto: link — makes the value clickable */
+  href?: string;
 }
 
 export interface EnquiryForm {
@@ -181,6 +183,12 @@ export interface SocialLink {
   icon: SocialIcon;
 }
 
+export interface ContactLine {
+  id: string;
+  value: string;
+  href?: string;
+}
+
 export interface FooterData {
   logo: string;
   brandName: string;
@@ -190,7 +198,7 @@ export interface FooterData {
   productsTitle: string;
   productsHref: string;
   contactTitle: string;
-  contact: string[];
+  contact: ContactLine[];
   copyright: string;
   poweredBy: { prefix: string; label: string; href: string };
   legalLinks: LinkItem[];

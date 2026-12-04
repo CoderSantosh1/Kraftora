@@ -40,7 +40,11 @@ export default function Footer() {
           <div className="col-span-2 text-center sm:col-span-1 sm:text-left">
             <h4 className="mb-5 font-serif text-xl text-white">{footer.contactTitle}</h4>
             <ul className="space-y-3">
-              {footer.contact.map((c) => <li key={c}>{c}</li>)}
+              {footer.contact.map((c) => (
+                <li key={c.id}>
+                  {c.href ? <a href={c.href} className="transition hover:text-kraft-400">{c.value}</a> : c.value}
+                </li>
+              ))}
             </ul>
           </div>
         </div>
