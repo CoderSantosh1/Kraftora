@@ -40,7 +40,11 @@ export default function Gallery() {
       {idx !== null && (
         <div className="fixed inset-0 z-[60] flex items-center justify-center bg-forest-950/95 p-6 animate-fade-in" onClick={() => setIdx(null)} role="dialog" aria-modal="true">
           <button className="absolute right-4 top-4 z-10 flex h-11 w-11 items-center justify-center rounded-full bg-forest-900/80 text-3xl text-kraft-100 hover:text-kraft-400 sm:right-6 sm:top-6" aria-label="Close">×</button>
-          <Image src={items[idx].photo} alt={items[idx].alt} width={items[idx].width} height={items[idx].height} className="max-h-[80vh] w-auto max-w-full rounded-xl object-contain animate-zoom-in sm:max-w-[calc(100%-8rem)]" onClick={(e) => e.stopPropagation()} />
+          {/* Fixed-size frame + fill/object-contain: every photo is scaled up to the largest size that fits,
+              so small source images no longer show tiny */}
+          <div key={idx} className="relative h-[70vh] w-full animate-zoom-in sm:h-[85vh] sm:w-[calc(100%-8rem)]" onClick={(e) => e.stopPropagation()}>
+            <Image src={items[idx].photo} alt={items[idx].alt} fill sizes="100vw" quality={90} className="rounded-xl object-contain" />
+          </div>
           {/* Arrows come after the image and sit on top (z-10) so they are never hidden behind it on small screens */}
           <button onClick={(e) => { e.stopPropagation(); setIdx((idx - 1 + items.length) % items.length); }} className="absolute bottom-8 left-1/2 z-10 flex h-12 w-12 -translate-x-[calc(100%+0.5rem)] items-center justify-center rounded-full bg-forest-900/80 text-4xl leading-none text-kraft-100 hover:text-kraft-400 sm:bottom-auto sm:left-4 sm:top-1/2 sm:-translate-x-0 sm:-translate-y-1/2" aria-label="Previous">‹</button>
           <button onClick={(e) => { e.stopPropagation(); setIdx((idx + 1) % items.length); }} className="absolute bottom-8 left-1/2 z-10 flex h-12 w-12 translate-x-2 items-center justify-center rounded-full bg-forest-900/80 text-4xl leading-none text-kraft-100 hover:text-kraft-400 sm:bottom-auto sm:left-auto sm:right-4 sm:top-1/2 sm:translate-x-0 sm:-translate-y-1/2" aria-label="Next">›</button>
