@@ -69,12 +69,20 @@ export default function About() {
           </div>
 
           <div className="stagger mt-8 flex flex-wrap items-center gap-8">
-            {counters.map((c) => (
-              <div key={c.id} className="border-l-2 border-kraft-500 pl-4">
-                <div className="font-serif text-3xl font-semibold text-forest-800"><span data-count={c.value} data-suffix={c.suffix}>0</span></div>
-                <div className="text-xs uppercase tracking-widest text-forest-700/70">{c.label}</div>
+            {counters.map((c, index) => (
+              <div
+                key={c.id}
+                className={`${index !== 0 ? "border-l-2 border-kraft-500" : ""} pl-4`}
+              >
+                <div className="font-serif text-3xl font-semibold text-forest-800">
+                  <span data-count={c.value} data-suffix={c.suffix}>0</span>
+                </div>
+                <div className="text-xs uppercase tracking-widest text-forest-700/70">
+                  {c.label}
+                </div>
               </div>
             ))}
+
             
           </div>
         </div>

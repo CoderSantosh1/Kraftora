@@ -52,17 +52,6 @@ export default function Hero() {
         </div>
 
       </div>
-
-      {/* Marquee */}
-      <div className="relative overflow-clip border-y border-kraft-400/15 bg-forest-950 py-4">
-        <div className="flex w-max animate-marquee gap-12 whitespace-nowrap text-kraft-300/80">
-          {Array.from({ length: 2 }).flatMap((_, k) =>
-            banner.marquee.map((t) => (
-              <span key={t + k} className="flex items-center gap-12 font-serif text-xl">{t}<span className="text-kraft-500">✦</span></span>
-            ))
-          )}
-        </div>
-      </div>
     </section>
   );
 }
